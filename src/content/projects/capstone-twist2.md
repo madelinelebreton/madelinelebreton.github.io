@@ -27,6 +27,15 @@ tags: [robotics]
 group: "robotics"
 latest: 1
 outcome: "A six-person team extending a humanoid robot's neck for surgical robotics research."
+galleryHeading: "Preliminary design"
+gallery:
+  - src: ../../assets/projects/capstone-twist2/neck-mechanism-cad.png
+    alt: "CAD model of the neck mechanism: a stereo camera on a vertical arm, held by servo-driven gears in a tan bracket that sits on a white model of the robot's head cap"
+    caption: "The neck mechanism in CAD: servo-driven gears and a bracket move the stereo camera, mounted on the robot's head cap."
+  - src: ../../assets/projects/capstone-twist2/system-architecture.png
+    alt: "System architecture diagram. On the operator side, a Quest 3 VR headset and a microphone for target selection connect to a PC running Ubuntu. On the robot, a microcontroller drives three servos, which move the ZED Mini stereo camera, and the camera's video returns to the PC."
+    caption: "The system architecture: the operator's headset and target selection connect through a PC to the microcontroller on the robot, which drives the servos; the stereo camera streams video back."
+    wide: true
 ---
 For my final year capstone project, I'm working with a team of six to build a neck for the Unitree G1 humanoid robot. The neck has 4 degrees of freedom and a camera that tracks a workspace or object of interest, so the robot keeps it in view without moving its torso. The robot is for surgical robotics research, where a person teleoperates it. We are extending the neck of [TWIST2](https://yanjieze.com/projects/TWIST2/), a humanoid teleoperation system. TWIST2 is a portable, scalable humanoid data collection system with whole-body control, used to collect long-horizon, whole-body, dexterous loco-manipulation data from the robot's own point of view.
 
