@@ -92,6 +92,28 @@ const { Content } = await render(project);
     </ul>
   )}
 
+  {d.galleryAbove && d.gallery.length > 0 && d.galleryHeading && (
+    <div class="prose gallery-heading"><h2>{d.galleryHeading}</h2></div>
+  )}
+  {d.galleryAbove && d.gallery.length > 0 && (
+    <section class="p-gallery-wrap" aria-label="Images">
+      <ul class:list={['p-gallery', { even: d.galleryHeight, grid: d.galleryColumns }]} style={[d.galleryHeight ? `--gh:${d.galleryHeight}rem` : '', d.galleryColumns ? `--gc:${d.galleryColumns}` : ''].filter(Boolean).join(';') || undefined}>
+        {d.gallery.map((g) => (
+          <li class={g.wide ? 'wide' : undefined}>
+            <figure>
+              {g.src.format === 'gif' || g.src.format === 'svg' ? (
+                <img src={g.src.src} alt={g.alt} width={g.src.width} height={g.src.height} loading="lazy" decoding="async" />
+              ) : (
+                <Image src={g.src} alt={g.alt} widths={g.wide ? [720, 1000, 1400] : [320, 480, 720, 1000]} sizes={g.wide ? "(max-width: 1400px) 100vw, 1330px" : "(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 25vw"} format="webp" quality={80} />
+              )}
+              {g.caption && <figcaption>{g.caption}</figcaption>}
+            </figure>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
   <div class:list={['prose', { rich: d.rich, 'media-wide': d.mediaWide }]} style={d.textWidth ? `max-width:${d.textWidth}rem` : undefined}>
     <Content />
   </div>
@@ -111,16 +133,16 @@ const { Content } = await render(project);
     </section>
   ))}
 
-  {d.gallery.length > 0 && d.galleryHeading && (
+  {!d.galleryAbove && d.gallery.length > 0 && d.galleryHeading && (
     <div class="prose gallery-heading"><h2>{d.galleryHeading}</h2></div>
   )}
-  {d.gallery.length > 0 && (
+  {!d.galleryAbove && d.gallery.length > 0 && (
     <section class="p-gallery-wrap" aria-label="Images">
       <ul class:list={['p-gallery', { even: d.galleryHeight, grid: d.galleryColumns }]} style={[d.galleryHeight ? `--gh:${d.galleryHeight}rem` : '', d.galleryColumns ? `--gc:${d.galleryColumns}` : ''].filter(Boolean).join(';') || undefined}>
         {d.gallery.map((g) => (
           <li class={g.wide ? 'wide' : undefined}>
             <figure>
-              {g.src.format === 'gif' ? (
+              {g.src.format === 'gif' || g.src.format === 'svg' ? (
                 <img src={g.src.src} alt={g.alt} width={g.src.width} height={g.src.height} loading="lazy" decoding="async" />
               ) : (
                 <Image src={g.src} alt={g.alt} widths={g.wide ? [720, 1000, 1400] : [320, 480, 720, 1000]} sizes={g.wide ? "(max-width: 1400px) 100vw, 1330px" : "(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 25vw"} format="webp" quality={80} />

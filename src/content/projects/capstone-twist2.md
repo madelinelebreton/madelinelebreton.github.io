@@ -5,11 +5,12 @@ summary: "Working on a team of six to extend a humanoid robot's neck with more d
 year: April 2026–present
 place: McMaster University
 order: 0
-cover: ../../assets/projects/capstone-twist2/placeholder.jpg
-coverAlt: The PCIGITI logo, in white on blue, with the lab's full name, the Wilfred and Joyce Posluns Centre for Image-Guided Innovation and Therapeutic Intervention.
-fit: contain
-plate: "#244f78"
-coverWidth: 24
+cover: ../../assets/projects/capstone-twist2/neck-cad-cover.jpg
+coverAlt: "CAD model of the neck mechanism: a stereo camera on a vertical arm, tilted by a servo and gears in a bracket that sits on a curved base."
+tileRatio: 1.6
+hideCover: true
+galleryHeight: 19
+galleryAbove: true
 status: in-progress
 facts:
   - label: Dates
@@ -24,11 +25,21 @@ facts:
     value: "Control and mechanical design."
 tools: [ROS 2, Simulink, NVIDIA Isaac Sim]
 tags: [robotics]
+gallery:
+  - src: ../../assets/projects/capstone-twist2/neck-cad.png
+    alt: "CAD model of the neck mechanism: a stereo camera on a vertical arm, tilted by a servo and gears in a bracket that sits on a curved base."
+    caption: "CAD model of the neck mechanism, with the stereo camera on top"
+  - src: ../../assets/projects/capstone-twist2/system-architecture.svg
+    alt: "System architecture diagram. Seven signal paths connect the operator through an external PC running Ubuntu 24 LTS to the G1's microcontroller, three servos and a stereo camera."
+    caption: "System architecture"
+  - src: ../../assets/projects/capstone-twist2/team-photo.jpg
+    alt: "The six members of the capstone team sitting on a bench under a bust of William McMaster, one holding a small red and yellow prototype of the neck."
+    caption: "My capstone team, with an initial prototype"
 group: "robotics"
 latest: 1
 outcome: "A six-person team extending a humanoid robot's neck for surgical robotics research."
 ---
-For my final year capstone project, I'm working with a team of six to build a neck for the Unitree G1 humanoid robot. The neck has 4 degrees of freedom and a camera that tracks a workspace or object of interest, so the robot keeps it in view without moving its torso. The robot is for surgical robotics research, where a person teleoperates it. We are extending the neck of [TWIST2](https://yanjieze.com/projects/TWIST2/), a humanoid teleoperation system. TWIST2 is a portable, scalable humanoid data collection system with whole-body control, used to collect long-horizon, whole-body, dexterous loco-manipulation data from the robot's own point of view.
+For my final year capstone project, I'm working with a team of six to build a neck for the Unitree G1 humanoid robot. The neck has 3 degrees of freedom and a camera that tracks a workspace or object of interest, so the robot keeps it in view without moving its torso. The robot is for surgical robotics research, where a person teleoperates it. We are extending the neck of [TWIST2](https://yanjieze.com/projects/TWIST2/), a humanoid teleoperation system.
 
 ## Tools
 

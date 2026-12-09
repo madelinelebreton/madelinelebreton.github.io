@@ -668,6 +668,8 @@ main:focus {
   font-size: 0.88rem;
   max-width: var(--measure);
 }
+.p-gallery-wrap + .prose { margin-top: 2.25rem; } /* body text under an image row (galleryAbove) */
+.project-meta + .prose { margin-top: 2rem; } /* body text directly under the facts (no cover or section links between) */
 .project-meta dt {
   color: var(--blue-soft);
 }

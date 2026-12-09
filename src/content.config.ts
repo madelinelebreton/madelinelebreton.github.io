@@ -26,6 +26,7 @@ const projects = defineCollection({
       latest: z.number().optional(), // pin to the home page "Latest projects" row; lower = further left
       cover: image().optional(),
       coverAlt: z.string().default(''),
+      galleryAbove: z.boolean().default(false), // show the image gallery above the body text, under the facts
       galleryHeading: z.string().optional(), // heading above the image gallery
       linksHeading: z.string().default('Links'), // heading above the links list at the foot of the page
       hideCover: z.boolean().default(false), // keep the cover for the Work grid tile but don't show it on the page
