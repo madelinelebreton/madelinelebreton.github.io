@@ -1,5 +1,5 @@
 ---
-title: "Ontario Cup Road Series"
+title: "Ontario Cup Road Series Winner"
 org: "Ontario, with Cyclery Racing"
 dates: "2023–2024"
 group: athletics
