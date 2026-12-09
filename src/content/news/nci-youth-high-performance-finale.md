@@ -1,7 +1,8 @@
 ---
-title: "Youth High-Performance Year-End Finale"
+title: "High-Performance Year-End Finale"
+titleSuffix: ": Awarded Female Rider of the Year"
 outlet: National Cycling Institute
-blurb: "From try-the-track to National Team, this year’s Female Rider of the Year winner is Madeline LeBreton"
+blurb: "From try-the-track to National Team, this year’s Female Rider of the Year winner is Madeline LeBreton."
 date: 2022-05-13
 href: https://ncirevolution.com/youth-high-performance-year-end-finale/
 group: athletics

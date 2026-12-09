@@ -30,7 +30,7 @@ const fmt = new Intl.DateTimeFormat('en-CA', { year: 'numeric', month: 'long', d
             <span>{n.data.outlet}</span>
             <time datetime={n.data.date.toISOString().slice(0, 10)}>{n.data.dateLabel ?? fmt.format(n.data.date)}</time>
           </p>
-          <h2>{n.data.titlePrefix && <>{n.data.titlePrefix} </>}<a href={n.data.href} rel="noopener">{n.data.title}</a>{n.data.titleSuffix && <> {n.data.titleSuffix}</>}</h2>
+          <h2>{n.data.titlePrefix && <>{n.data.titlePrefix} </>}<a href={n.data.href} rel="noopener">{n.data.title}</a>{n.data.titleSuffix && <>{/^[:;,.]/.test(n.data.titleSuffix) ? "" : " "}{n.data.titleSuffix}</>}</h2>
           {n.data.blurb && <p class="news-blurb">{n.data.blurb}</p>}
           <a class="read-more" href={n.data.href} rel="noopener">
             {n.data.kind === 'video' ? 'Watch' : 'Read more'}<span class="sr-only"> at {n.data.outlet}: {n.data.title}</span>

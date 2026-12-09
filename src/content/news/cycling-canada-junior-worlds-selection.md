@@ -1,7 +1,7 @@
 ---
 title: "Cycling Canada announces selection for Junior Track World Championships"
 outlet: Cycling Canada
-blurb: "This year’s cohort for Junior Track Worlds continues to show the strength of our development athletes in Canada"
+blurb: "This year’s cohort for Junior Track Worlds continues to show the strength of our development athletes in Canada."
 date: 2022-08-12
 href: https://cyclingcanada.ca/news/cycling-canada-announces-selection-for-junior-track-world-championships/
 group: athletics

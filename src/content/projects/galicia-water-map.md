@@ -37,7 +37,7 @@ group: "spatial"
 
 <div>
 
-A systems map of the water cycle in Galicia, built in Kumu at Fundación RIA with Pablo Gallego Picard of Universidade da Coruña. It shows how human activity and the water cycle affect each other, so that scientists, architects, engineers, planners and community members can see the connections at a glance and discuss them across disciplines. Kumu featured it as a Project of the Week.
+A systems map of the water cycle in Galicia, built in Kumu at Fundación RIA with Pablo Gallego of Universidade da Coruña. It shows how human activity and the water cycle affect each other, so that scientists, architects, engineers, planners and community members can see the connections at a glance and discuss them across disciplines. Kumu featured it as a Project of the Week.
 
 The natural water cycle is the foundation of the map, with human activity layered around it: feedback loops, findings from a literature review, the cultural significance of water and possible next steps for research and intervention. The map is meant to be explored rather than read from start to finish, by following the connections, spotting the feedback loops and seeing how a decision in one place affects outcomes elsewhere.
 
@@ -97,7 +97,7 @@ Next I tried different ways of laying out the connections between the themes to 
 ![Four sketches of the same connections laid out four ways: by connection, by scale, by historical order and by journey, with the journey layout highlighted in yellow.](../../assets/projects/galicia-water-map/process/connections-layouts.png "even21: The same themes laid out by connection, by scale, in historical order and as a journey.")
 ![Sticky note titled Narrative Connections above a web of the themes linked by labelled arrows.](../../assets/projects/galicia-water-map/process/narrative-connections.png "Linking the major themes into a narrative.")
 
-## Identifying gaps with Pablo Gallego Picard
+## Identifying gaps with Pablo Gallego
 
 A coffee chat with Pablo showed gaps that a literature review could not fill. He told me that water quality matters a great deal in Galicia and that runoff from cattle and agriculture carries nitrogen. He described dams and the privatization of public land as a cause of what he called “water death”. He pointed me to cultural references, including the campano, the traditions of cleaning canals and the temple in Lugo, and said the map should show how small projects can have large effects, because people need to be given hope. As a result I added two themes: cultural and traditional water knowledge, and governance fragmentation.
 
