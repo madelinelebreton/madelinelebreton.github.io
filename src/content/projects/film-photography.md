@@ -8,11 +8,13 @@ order: 4
 cover: ../../assets/projects/film/01-snowy-ridge-radar.jpg
 coverAlt: A smiling hiker in a black beanie and grey jacket on a snowy ridge at dusk, with a radar tower and mountains behind.
 focal: center
-photoRows: [3, 2, 2, 2]
+photoRows: [3, 3, 3]
 ---
 Documenting the journey...
 
-![Three people sitting on a mountain summit at sunset, looking out over a valley toward a snowy range.](../../assets/projects/film/02-summit-sunset.jpg)
+![A large rock peak against a deep blue sky, with the pink sprocket holes of the film frame showing above it.](../../assets/projects/film/06-film-sprockets-peak.jpg)
+
+![A red car blurred by motion going through a hairpin bend, with guardrails and trees beside the road.](../../assets/projects/film/08-hairpin-car.jpg)
 
 ![A sharp rock spire rising out of cloud above a snowy forested slope against a teal sky.](../../assets/projects/film/03-rock-spire-cloud.jpg)
 
@@ -20,10 +22,8 @@ Documenting the journey...
 
 ![Three people seen from behind, looking out over a wide valley with a river and snow-covered mountains in warm evening light.](../../assets/projects/film/05-valley-from-above.jpg)
 
-![A large rock peak against a deep blue sky, with the pink sprocket holes of the film frame showing above it.](../../assets/projects/film/06-film-sprockets-peak.jpg)
-
 ![A hiker in a white cap walking across scree below three red-orange rock towers under a clear blue sky.](../../assets/projects/film/07-scree-towers.jpg)
 
-![A red car blurred by motion going through a hairpin bend, with guardrails and trees beside the road.](../../assets/projects/film/08-hairpin-car.jpg)
-
 ![Two hikers standing small at the foot of a tall, narrow rock gully with red and grey walls.](../../assets/projects/film/09-narrow-gully.jpg)
+
+![Three people sitting on a mountain summit at sunset, looking out over a valley toward a snowy range.](../../assets/projects/film/02-summit-sunset.jpg)
