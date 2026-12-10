@@ -14,4 +14,4 @@ links:
     href: "https://ncirevolution.com/youth-high-performance-year-end-finale/"
 ---
 
-Female Rider of the Year, 2022. From November 2021 to December 2024 I also mentored youth and women in cycling, leading development clinics and Learn to Race events.
+Awarded Female Rider of the Year, 2022. Mentored youth and women in cycling, leading development clinics and Learn to Race events.
