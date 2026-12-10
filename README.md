@@ -407,3 +407,4 @@ Same as a leadership entry: one Markdown file in `src/content/exploring/` plus p
 - CV PDF (2026-11-25): EMBL entry now reads "Instrumentation Team Trainee – European Molecular Biology Laboratory" ("Instrumentation Team" moved from the end of the italic organisation name into the bold title). Edited in place; nothing else changed.
 - Media page: every caption now ends with a period; Kumu caption credits "Pablo Gallego" (Picard removed here and on the Galicia water map and Fundación RIA pages); NRC CO₂ caption drops "at the NRC"; NCI entry retitled "High-Performance Year-End Finale: Awarded Female Rider of the Year" (a `titleSuffix` starting with punctuation now attaches without a space)
 - Beyond the lab: Ontario Cup entry retitled "Ontario Cup Road Series Winner"
+- Beyond the lab: UCI stage races text now reads "Competed in professional stage races with Cyclery Racing, including the Tour de Gatineau and Joe Martin Stage Race."

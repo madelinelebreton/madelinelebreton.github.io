@@ -15,4 +15,4 @@ images:
     alt: "A large peloton riding along a tree lined park road"
 ---
 
-Stage racing with Cyclery Racing, including the Tour de Gatineau and Joe Martin Stage Race.
+Competed in professional stage races with Cyclery Racing, including the Tour de Gatineau and Joe Martin Stage Race.
