@@ -411,3 +411,4 @@ Same as a leadership entry: one Markdown file in `src/content/exploring/` plus p
 - Beyond the lab: NCI Female Rider entry text now reads "Awarded Female Rider of the Year, 2022. Mentored youth and women in cycling, leading development clinics and Learn to Race events."
 - Beyond the lab: CTV's The Social gallery, first and second images swapped
 - Rope adaptive reuse page: removed the first sentence of the intro
+- Beyond the lab: new Creative project "Film photography" (caption "Documenting the journey...") with 11 film photos
