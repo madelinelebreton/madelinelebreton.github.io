@@ -7,8 +7,7 @@ order: 4
 cover: ../../assets/projects/film/01-snowy-ridge-radar.jpg
 coverAlt: A smiling hiker in a black beanie and grey jacket on a snowy ridge at dusk, with a radar tower and mountains behind.
 focal: center
-photoRows: [3, 2, 2, 2, 2]
-photoRowScale: [1, 1, 1, 1, 0.68]
+photoRows: [3, 2, 2, 2]
 ---
 Documenting the journey...
 
@@ -27,7 +26,3 @@ Documenting the journey...
 ![A red car blurred by motion going through a hairpin bend, with guardrails and trees beside the road.](../../assets/projects/film/08-hairpin-car.jpg)
 
 ![Two hikers standing small at the foot of a tall, narrow rock gully with red and grey walls.](../../assets/projects/film/09-narrow-gully.jpg)
-
-![Rock towers against a bright blue sky, with pink film sprocket holes down the right edge and a green slope below.](../../assets/projects/film/10-sprockets-towers.jpg)
-
-![A hiker with a backpack walking toward a layered rock face under a purple-blue sky with two paragliders.](../../assets/projects/film/11-paragliders.jpg)
