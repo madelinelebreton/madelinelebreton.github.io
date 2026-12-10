@@ -409,3 +409,4 @@ Same as a leadership entry: one Markdown file in `src/content/exploring/` plus p
 - Beyond the lab: Ontario Cup entry retitled "Ontario Cup Road Series Winner"
 - Beyond the lab: UCI stage races text now reads "Competed in professional stage races with Cyclery Racing, including the Tour de Gatineau and Joe Martin Stage Race."
 - Beyond the lab: NCI Female Rider entry text now reads "Awarded Female Rider of the Year, 2022. Mentored youth and women in cycling, leading development clinics and Learn to Race events."
+- Beyond the lab: CTV's The Social gallery, first and second images swapped
