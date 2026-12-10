@@ -412,3 +412,4 @@ Same as a leadership entry: one Markdown file in `src/content/exploring/` plus p
 - Beyond the lab: CTV's The Social gallery, first and second images swapped
 - Rope adaptive reuse page: removed the first sentence of the intro
 - Beyond the lab: new Creative project "Film photography" (caption "Documenting the journey...") with 9 film photos
+- Film photography page: summary line hidden under the title (kept for search previews)

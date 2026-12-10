@@ -1,6 +1,7 @@
 ---
 title: Film photography
 summary: Film photographs from mountain trips.
+hideLede: true
 year: Ongoing
 section: explore
 order: 4
