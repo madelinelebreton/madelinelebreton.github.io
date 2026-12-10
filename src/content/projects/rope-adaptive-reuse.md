@@ -9,7 +9,7 @@ coverAlt: A knotted rope fruit basket held by hand under a wooden rail, with ban
 focal: center
 photoRows: [2, 3, 2]
 ---
-Adaptive reuse of old rope from my sailboat. I learned knots like the modified snake knot and used them to make a hanging fruit basket, pulls for snap shackles, and a storage hammock.
+I learned knots like the modified snake knot and used them to make a hanging fruit basket, pulls for snap shackles, and a storage hammock.
 
 ![The fruit basket hanging under a wooden rail inside a cabinet, with fruit in the net.](../../assets/projects/rope/fruit-basket-cabinet.jpg)
 
